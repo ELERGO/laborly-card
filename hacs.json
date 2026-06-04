@@ -1,0 +1,7 @@
+{
+  "name": "Laborly Card",
+  "render_readme": true,
+  "homeassistant": "2024.1.0",
+  "filename": "laborly-card.js",
+  "category": "plugin"
+}
